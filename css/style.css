@@ -1,0 +1,156 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cor-principal: #8b7465;
+    --cor-secundaria: #e9dfd7;
+    --cor-fundo: #faf8f6;
+    --cor-texto: #403832;
+    --cor-branca: #ffffff;
+    --espacamento: 20px;
+    --borda-raio: 6px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+#cabecalho {
+    background-color: var(--cor-secundaria);
+    text-align: center;
+    padding: 30px;
+    color: var(--cor-texto);
+}
+
+#cabecalho h1 {
+    color: var(--cor-principal);
+    font-size: 2rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 var(--espacamento);
+}
+
+.card {
+    background-color: var(--cor-branca);
+    padding: var(--espacamento);
+    margin-bottom: 25px;
+    border: 1px solid var(--cor-secundaria);
+    border-radius: var(--borda-raio);
+}
+
+h2 {
+    color: var(--cor-principal);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.imagem-colecao {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: var(--borda-raio);
+    margin: 10px 0;
+}
+
+.lista-categorias {
+    padding-left: 25px;
+    list-style-type: disc;
+}
+
+.lista-categorias li {
+    margin-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid var(--cor-secundaria);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--cor-secundaria);
+}
+
+a:link {
+    color: var(--cor-principal);
+}
+
+a:visited {
+    color: #766052;
+}
+
+a:hover {
+    color: #3700ff;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #594538;
+}
+
+fieldset {
+    border: 1px solid var(--cor-secundaria);
+    border-radius: var(--borda-raio);
+    padding: 15px;
+}
+
+legend {
+    color: var(--cor-principal);
+    padding: 0 5px;
+}
+
+input {
+    width: 100%;
+    max-width: 350px;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #000000;
+    border-radius: var(--borda-raio);
+    font-size: 1rem;
+}
+
+.botao {
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    border: none;
+    padding: 12px 18px;
+    margin-top: 10px;
+    border-radius: var(--borda-raio);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #766052;
+}
+
+footer {
+    background-color: var(--cor-secundaria);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
