@@ -1,28 +1,28 @@
 :root {
-    --cor-principal: #8b7465;
-    --cor-secundaria: #e9dfd7;
-    --cor-fundo: #faf8f6;
-    --cor-texto: #403832;
-    --cor-branca: #ffffff;
+    --corprincipal: #8b7465;
+    --corsecundaria: #e9dfd7;
+    --corfundo: #faf8f6;
+    --cortexto: #403832;
+    --corbranca: #ffffff;
     --espacamento: 20px;
     --borda-raio: 6px;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
+    background-color: var(--corfundo);
+    color: var(--cortexto);
     line-height: 1.6;
 }
 #cabecalho {
-    background-color: var(--cor-secundaria);
+    background-color: var(--corsecundaria);
     text-align: center;
     padding: 30px;
-    color: var(--cor-texto);
+    color: var(--cortexto);
 }
 
 #cabecalho h1 {
-    color: var(--cor-principal);
+    color: var(--corprincipal);
     font-size: 2rem;
 }
 
@@ -33,15 +33,15 @@ main {
 }
 
 .card {
-    background-color: var(--cor-branca);
+    background-color: var(--corbranca);
     padding: var(--espacamento);
     margin-bottom: 25px;
-    border: 1px solid var(--cor-secundaria);
+    border: 1px solid var(--corsecundaria);
     border-radius: var(--borda-raio);
 }
 
 h2 {
-    color: var(--cor-principal);
+    color: var(--corprincipal);
     font-size: 1.5rem;
     margin-bottom: 15px;
 }
@@ -76,17 +76,17 @@ table {
 }
 
 th, td {
-    border: 1px solid var(--cor-secundaria);
+    border: 1px solid var(--corsecundaria);
     padding: 10px;
     text-align: left;
 }
 
 th {
-    background-color: var(--cor-secundaria);
+    background-color: var(--corsecundaria);
 }
 
 a:link {
-    color: var(--cor-principal);
+    color: var(--corprincipal);
 }
 
 a:visited {
@@ -103,13 +103,13 @@ a:active {
 }
 
 fieldset {
-    border: 1px solid var(--cor-secundaria);
+    border: 1px solid var(--corsecundaria);
     border-radius: var(--borda-raio);
     padding: 15px;
 }
 
 legend {
-    color: var(--cor-principal);
+    color: var(--corprincipal);
     padding: 0 5px;
 }
 
@@ -124,7 +124,7 @@ input {
 }
 
 .botao {
-    background-color: var(--cor-principal);
+    background-color: var(--corprincipal);
     color: var(--cor-branca);
     border: none;
     padding: 12px 18px;
@@ -139,7 +139,7 @@ input {
 }
 
 footer {
-    background-color: var(--cor-secundaria);
+    background-color: var(--corsecundaria);
     text-align: center;
     padding: 15px;
     margin-top: 30px;
