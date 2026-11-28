@@ -1,13 +1,3 @@
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    padding: 0;
-}
-
 :root {
     --corprincipal: #8b7465;
     --corsecundaria: #e9dfd7;
