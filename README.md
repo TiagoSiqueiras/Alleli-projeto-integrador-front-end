@@ -1,19 +1,73 @@
-🛍️ Loja Alelli - Landing Page
+# Alelli – Moda Feminina
 
-Uma página web desenvolvida em HTML5 puro para a loja de moda feminina Alelli. O projeto apresenta a nova coleção da marca, produtos em destaque e um formulário interativo para captação de clientes.
+Projeto Integrador desenvolvido para a disciplina de Desenvolvimento Front-end para Web.
 
-Recursos e Estruturas Utilizadas:
-* **HTML5 Semântico:** Estruturação correta com `<header>`, `<main>`, `<section>` e `<footer>` para melhor organização e acessibilidade.
-* **Vitrine de Dados:** Uso de listas (`<ul>`) para categorias e tabelas (`<table>`) para exibição de preços.
-* **Multimídia:** Player de vídeo integrado (`<video>`) exibindo os desfiles da marca.
-* **Formulário de Cadastro:** Área de inscrição de clientes com `<fieldset>`, validações nativas (`required`), restrições numéricas (`min`/`max`) e tipos de input específicos (e-mail, data e número).
+## Sobre o projeto
 
-**Como rodar o projeto localmente:**
-1. Clone este repositório ou faça o download dos arquivos.
-2. Certifique-se de que os arquivos de mídia da loja (como `Modelo1.png` e `Apresentação.mp4`) estão salvos na mesma pasta raiz.
-3. Clique duas vezes no arquivo `index.html` para abri-lo diretamente no seu navegador. Nenhuma instalação adicional é necessária!
+A Alelli é uma loja fictícia de moda feminina criada com o objetivo de apresentar produtos, categorias e informações de uma loja virtual.
 
+O projeto utiliza HTML, CSS e JavaScript para desenvolver uma página simples, organizada e funcional.
 
+## Funcionalidades
+
+- Apresentação dos produtos da loja.
+- Exibição de preços e categorias.
+- Análise dos preços dos produtos com base em um valor de referência.
+- Classificação dos produtos em:
+  - Abaixo do limite.
+  - Dentro do limite.
+  - Acima do limite.
+- Análise da quantidade de produtos em estoque.
+- Classificação do estoque em:
+  - Disponível.
+  - Estoque baixo.
+  - Esgotado.
+- Cálculo do valor total em estoque e do preço médio dos produtos.
+- Exibição dos resultados diretamente na página.
+
+## Tecnologias utilizadas
+
+- HTML5 – Estrutura da página.
+- CSS3 – Estilização e cores.
+- JavaScript – Funções, arrays, objetos e manipulação do DOM.
+
+## Organização dos arquivos
+
+```text
+projeto-integrador/
+│
+├── index.html
+│
+├── css/
+│   ├── reset.css
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── imagens/
+```
+
+## Como executar o projeto
+
+1. Baixe ou clone este repositório do GitHub.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Verifique se os arquivos `index.html`, `css/style.css` e `js/script.js` estão nas pastas corretas.
+4. Abra o arquivo `index.html` no navegador. Você também pode utilizar a extensão Live Server do VS Code.
+5. A página da Alelli será exibida.
+6. Ao carregar a página, será solicitado um preço de referência entre 1 e 1000.
+7. Digite o valor desejado e confirme.
+8. Os produtos serão exibidos com suas classificações de preço e estoque, além do resumo da análise.
+
+**Observação:** para visualizar os resultados, é necessário permitir a execução do JavaScript no navegador.
+
+## Objetivo
+
+Aplicar os conhecimentos de desenvolvimento front-end, utilizando HTML, CSS e JavaScript para criar uma página de loja virtual e realizar uma pequena análise de dados dos produtos.
+
+---
+
+**Projeto Integrador – Desenvolvimento Front-end para Web**
 
 AVALIAÇÃO PO PARES - avaliado por Isaac Cardoso:
 
