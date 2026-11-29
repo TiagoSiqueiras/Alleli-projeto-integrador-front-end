@@ -6,6 +6,7 @@
     --corbranca: #ffffff;
     --espacamento: 20px;
     --borda-raio: 6px;
+    --corpreta: #000000;
 }
 
 body {
@@ -20,18 +21,15 @@ body {
     padding: 30px;
     color: var(--cortexto);
 }
-
 #cabecalho h1 {
     color: #000000;
     font-size: 2rem;
 }
-
 main {
     max-width: 900px;
     margin: 30px auto;
     padding: 0 var(--espacamento);
 }
-
 .card {
     background-color: var(--corbranca);
     padding: var(--espacamento);
@@ -39,20 +37,17 @@ main {
     border: 1px solid var(--corsecundaria);
     border-radius: var(--borda-raio);
 }
-
 h2 {
     color: #000000;
     font-size: 1.5rem;
     margin-bottom: 15px;
 }
-
 h3 {
     color: #000;
     font-size: 1.15rem;
     margin-top: 20px;
     margin-bottom: 10px;
 }
-
 .imagem-colecao {
     width: 100%;
     max-width: 300px;
@@ -60,60 +55,48 @@ h3 {
     border-radius: var(--borda-raio);
     margin: 10px 0;
 }
-
 .lista-categorias {
     padding-left: 25px;
     list-style-type: disc;
 }
-
 .lista-categorias li {
     margin-bottom: 5px;
 }
-
 table {
     width: 100%;
     border-collapse: collapse;
     margin: 15px 0;
 }
-
 th, td {
     border: 1px solid var(--corsecundaria);
     padding: 10px;
     text-align: left;
 }
-
 th {
     background-color: var(--corsecundaria);
 }
-
 a:link {
     color: var(--corprincipal);
 }
-
 a:visited {
     color: #766052;
 }
-
 a:hover {
     color: #3700ff;
     text-decoration: underline;
 }
-
 a:active {
     color: #594538;
 }
-
 fieldset {
     border: 1px solid var(--corsecundaria);
     border-radius: var(--borda-raio);
     padding: 15px;
 }
-
 legend {
     color: var(--corprincipal);
     padding: 0 5px;
 }
-
 input {
     width: 100%;
     max-width: 350px;
@@ -123,7 +106,6 @@ input {
     border-radius: var(--borda-raio);
     font-size: 1rem;
 }
-
 .botao {
     background-color: var(--corprincipal);
     color: var(--corbranca);
@@ -134,18 +116,15 @@ input {
     font-size: 1rem;
     cursor: pointer;
 }
-
 .botao:hover {
     background-color: #766052;
 }
-
 footer {
     background-color: var(--corsecundaria);
     text-align: center;
     padding: 15px;
     margin-top: 30px;
 }
-
 .navegacao ul {
     display: flex;
     justify-content: center;
@@ -155,38 +134,52 @@ footer {
     padding: 0;
     margin-top: 20px;
 }
-
 .navegacao a {
     text-decoration: none;
     color: var(--cortexto);
     padding: 8px;
 }
-
 .navegacao a:hover,
 .navegacao a:focus-visible {
     color: var(--corprincipal);
     text-decoration: underline;
 }
-
 .grade-categorias {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 15px;
     margin: 20px 0;
 }
-
 .categoria-item {
     background-color: var(--corfundo);
     border: 1px solid var(--corsecundaria);
     border-radius: var(--borda-raio);
     padding: 15px;
 }
-
 .categoria-item:nth-child(2) {
     background-color: var(--corsecundaria);
 }
-
 .categoria-item:hover {
     transform: translateY(-3px);
     transition: transform 0.2s;
+}
+.produto-analise {
+    background-color: var(--corfundo);
+    border: 1px solid var(--corpreta);
+    border-radius: var(--borda-raio);
+    padding: 15px;
+    margin: 10px 0;
+}
+.produto-analise.disponivel {
+    border-left: 5px solid green;
+}
+.produto-analise.baixo {
+    border-left: 5px solid orange;
+}
+.produto-analise.esgotado {
+    border-left: 5px solid red;
+}
+.resumo-estoque {
+    font-weight: bold;
+    margin-top: 20px;
 }
