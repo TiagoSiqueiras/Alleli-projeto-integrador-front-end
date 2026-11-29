@@ -10,7 +10,7 @@ Recursos e Estruturas Utilizadas:
 
 **Como rodar o projeto localmente:**
 1. Clone este repositório ou faça o download dos arquivos.
-2. Certifique-se de que os arquivos de mídia da loja (como `Modelo1.png` e `IMG_4893.MP4`) estão salvos na mesma pasta raiz.
+2. Certifique-se de que os arquivos de mídia da loja (como `Modelo1.png` e `Apresentação.mp4`) estão salvos na mesma pasta raiz.
 3. Clique duas vezes no arquivo `index.html` para abri-lo diretamente no seu navegador. Nenhuma instalação adicional é necessária!
 
 
