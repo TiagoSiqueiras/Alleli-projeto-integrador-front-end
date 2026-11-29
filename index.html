@@ -4,31 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alelli - Moda Feminina</title>
+
+    <link rel="stylesheet" href="/reset.css"/>
+    <link rel="stylesheet" href="/style.css"/>
 </head>
 <body>
 
-    <header>
+    <header id="cabecalho">
+
         <h1>Alelli</h1>
         <p>Roupas modernas e atemporais para você expressar seu melhor estilo em todas as ocasiões.</p>
+
+        <nav class="navegacao">
+            <ul>
+                <li><a href="#colecao">Nossa Coleção</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#cadastro">Cadastro</a></li>
+            </ul>
+        </nav>
+
     </header>
 
     <main>
 
-        <section>
+        <section class="card" id="colecao">
             <h2>Nossa Coleção</h2>
-            
-            <img src="Modelo1.png" alt="Nossa Modelo com as Roupas da Alelli" width="300">
+
+            <img class="imagem-colecao" src="Modelo1.png" alt="Nossa Modelo com as Roupas Alelli">
 
             <p>Descubra as peças que são tendência nesta temporada e renove seu guarda-roupa.</p>
 
             <h3>Nossas Categorias</h3>
-            <ul>
-                <li>Vestidos e Saias</li>
-                <li>Blusas e Camisas</li>
-                <li>Calças e Alfaiataria</li>
-            </ul>
 
-            <h3>Mais Vendidos do Mês</h3>
+            <div class="grade-categorias">
+
+                <article class="categoria-item">
+                    <h3>Vestidos e Saias</h3>
+                    <p>Peças modernas para diferentes ocasiões.</p>
+                </article>
+
+                <article class="categoria-item">
+                    <h3>Blusas e Camisas</h3>
+                    <p>Modelos confortáveis e elegantes.</p>
+                </article>
+
+                <article class="categoria-item">
+                    <h3>Calças e Alfaiataria</h3>
+                    <p>Estilo e conforto para o dia a dia.</p>
+                </article>
+
+            </div>
+
+            <h3 id="produtos">Mais Vendidos do Mês</h3>
+
             <table>
                 <thead>
                     <tr>
@@ -56,15 +84,14 @@
             <h3>Desfile: Nova Coleção Outono-Inverno</h3>
 
             <video controls width="300" poster="assets/images/poster-desfile.jpg" preload="none">
-                <source src="IMG_4893.MP4" type="video/mp4">
-                
+                <source src="Apresentação.MP4" type="video/mp4">
+            </video>
         </section>
 
-        <section>
+        <section class="card" id="cadastro">
             <h2>Cadastro Clube Alelli</h2>
 
             <form action="#" method="POST">
-
                 <fieldset>
                     <legend>Dados da Cliente (Receba Ofertas Exclusivas)</legend>
 
@@ -90,16 +117,14 @@
                 </fieldset>
 
                 <p>
-                    <button type="submit">Quero ser do Clube Alelli</button>
+                    <button class="botao" type="submit">Quero ser do Clube Alelli</button>
                 </p>
             </form>
         </section>
 
     </main>
-
     <footer>
         <p>&copy; 2026 Loja Alelli - Todos os direitos reservados.</p>
     </footer>
-
 </body>
 </html>
