@@ -138,6 +138,44 @@
     <footer>
         <p>&copy; 2026 Loja Alelli - Todos os direitos reservados.</p>
     </footer>
+    
+    
+<section id="resultado">
+    <h2>Análise dos Produtos</h2>
+
+    <label for="busca">Buscar produto:</label>
+    <input type="search" id="busca" placeholder="Digite o nome do produto">
+
+    <button type="button" id="botaoFiltro" aria-pressed="false">
+        Mostrar estoque baixo
+    </button>
+
+    <ul id="lista"></ul>
+
+    <p id="resumo" aria-live="polite"></p>
+
+    <h3>Adicionar produto</h3>
+
+    <form id="formProduto">
+        <label for="nomeProduto">Nome:</label>
+        <input type="text" id="nomeProduto" required>
+
+        <label for="precoProduto">Preço:</label>
+        <input type="number" id="precoProduto" min="0.01" step="0.01" required>
+
+        <label for="estoqueProduto">Estoque:</label>
+        <input type="number" id="estoqueProduto" min="0" step="1" required>
+
+        <label for="categoriaProduto">Categoria:</label>
+        <select id="categoriaProduto" required>
+            <option value="vestido">Vestidos e Saias</option>
+            <option value="blusa">Blusas e Camisas</option>
+            <option value="calca">Calças e Alfaiataria</option>
+        </select>
+
+        <button type="submit">Adicionar produto</button>
+    </form>
+</section>
 
     <script src="js/script.js" defer></script>
 </body>
