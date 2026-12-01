@@ -4,7 +4,7 @@ Projeto Integrador desenvolvido para a disciplina de Desenvolvimento Front-end p
 
 ## Sobre o projeto
 
-A Alelli é uma loja fictícia de moda feminina criada com o objetivo de apresentar produtos, categorias e informações de uma loja virtual.
+A Alelli é uma loja de moda feminina criada com o objetivo de apresentar produtos, categorias e informações de uma loja virtual.
 
 O projeto utiliza HTML, CSS e JavaScript para desenvolver uma página simples, organizada e funcional.
 
