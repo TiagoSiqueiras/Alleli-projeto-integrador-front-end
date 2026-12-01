@@ -87,4 +87,13 @@ Telas:
 ![Categorias](telas/DesfileAlelli.png)
 
 ### Cadastro
-![Cadastro](telas/CadastroClubeAleli.png)
+![Cadastro](telas/CadastroClubeAlelli.png)
+
+### Analise
+![Analise](telas/AnalisedosProdutos.png)
+
+### Produtos
+![Produtos](telas/Produtos.png)
+
+### Adicionar Produtos
+![Adicionar Produtos](telas/AdicionarProdutos.png)
