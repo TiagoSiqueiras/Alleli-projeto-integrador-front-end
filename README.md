@@ -47,10 +47,13 @@ projeto-integrador/
 │   └── script.js
 │
 └── prints/
-    ├── tela-inicial.png
-    ├── produtos.png
-    ├── categorias.png
-    └── cadastro.png
+    ├── Inicio.png
+    ├── Categorias.png
+    ├── DesfileAlelli.png
+    ├── CadastroClubeAlelli.png
+    ├── AnalisedosProdutos.png
+    ├── Produtos.png
+    └── AdicionarProdutos.png
 ```
 
 ## Como executar o projeto
