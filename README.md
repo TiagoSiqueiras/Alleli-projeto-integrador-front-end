@@ -37,6 +37,7 @@ O projeto utiliza HTML, CSS e JavaScript para desenvolver uma página simples, o
 projeto-integrador/
 │
 ├── index.html
+├── README.md
 │
 ├── css/
 │   ├── reset.css
@@ -45,7 +46,11 @@ projeto-integrador/
 ├── js/
 │   └── script.js
 │
-└── imagens/
+└── prints/
+    ├── tela-inicial.png
+    ├── produtos.png
+    ├── categorias.png
+    └── cadastro.png
 ```
 
 ## Como executar o projeto
