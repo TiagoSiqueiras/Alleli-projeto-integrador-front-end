@@ -120,4 +120,4 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 
 ## Celular
 
-(telas/Celular1.png)
+![Celular](telas/Celular1.jpg)
