@@ -11,9 +11,11 @@ RGM - 48435937
 
 ## Sobre o projeto
 
-A Alelli é uma loja de moda feminina criada com o objetivo de apresentar produtos, categorias e informações de uma loja virtual.
-
-O projeto utiliza HTML, CSS e JavaScript para desenvolver uma página simples, organizada e funcional.
+O projeto Alelli é uma loja fictícia de moda feminina, desenvolvida com HTML, CSS e JavaScript.  
+O site apresenta uma coleção de roupas, com informações sobre produtos, preços e categorias.  
+Seu objetivo é oferecer uma experiência simples e organizada para os visitantes.  
+Também possui recursos interativos, como busca, filtros e cadastro de novos produtos.  
+O projeto foi desenvolvido para aplicar na prática os conhecimentos de desenvolvimento front-end.
 
 ## Funcionalidades
 
@@ -262,22 +264,3 @@ Arquivo: `js/script.js`
 | Atualização do resumo | `resumo.textContent = ...` |
 | Segurança | `nome.textContent = produto.nome;` |
 | Conexão com HTML | `<script src="./js/script.js" defer></script>` |
-
-## 3 – README
-
-Arquivo: `README.md`
-
-| Requisito | Linha de código |
-|---|---|
-| Título do projeto | `# Alelli – Moda Feminina` |
-| Descrição | `## Sobre o projeto` |
-| Tecnologias utilizadas | `## Tecnologias utilizadas` |
-| Funcionalidades | `## Funcionalidades` |
-| Organização dos arquivos | `## Organização dos arquivos` |
-| Como executar | `## Como executar o projeto` |
-| Capturas de tela desktop | `![Versão Desktop](assets/images/print-desktop.png)` |
-| Capturas de tela mobile | `![Versão Mobile](assets/images/print-mobile.png)` |
-
----
-
-**Projeto Integrador – Desenvolvimento Front-end para Web**
