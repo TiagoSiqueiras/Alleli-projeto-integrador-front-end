@@ -120,4 +120,11 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 
 ## Celular
 
-![Celular](telas/Celular1.jpg,Celular2.jpg)
+![Inicio](telas/Celular1.jpg)
+![Categorias](telas/Celular2.jpg)
+![Produtos](telas/Celular3.jpg)
+![Apresentação](telas/Celular4.jpg)
+![Analise dos Produtos](telas/Celular5.jpg)
+![Adicionar Produtos](telas/Celular6.jpg)
+![Tabela](telas/Celular7.jpg)
+![Cadastro Clube Alelli](telas/Celular8.jpg)
