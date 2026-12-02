@@ -4,7 +4,9 @@ Projeto Integrador desenvolvido para a disciplina de Desenvolvimento Front-end p
 
 ## Autor
 Nome - Tiago Muniz Siqueira
+
 Curso - Análise e desenvolvimento de sistemas
+
 RGM - 48435937
 
 ## Sobre o projeto
