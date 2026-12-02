@@ -3,180 +3,273 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alelli: moda feminina moderna e atemporal. Confira nossa coleção e produtos.">
     <title>Alelli - Moda Feminina</title>
 
-    <link rel="stylesheet" href="/reset.css"/>
-    <link rel="stylesheet" href="/style.css"/>
+    <link rel="stylesheet" href="/reset.css">
+    <link rel="stylesheet" href="/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
     <header id="cabecalho">
+        <a class="marca" href="#inicio" aria-label="Alelli - início">
+            <h1>Alelli</h1>
+        </a>
 
-        <h1>Alelli</h1>
         <p>Roupas modernas e atemporais para você expressar seu melhor estilo em todas as ocasiões.</p>
-
-        <nav class="navegacao">
-            <ul>
-                <li><a href="#colecao">Nossa Coleção</a></li>
-                <li><a href="#produtos">Produtos</a></li>
-                <li><a href="#cadastro">Cadastro</a></li>
-            </ul>
-        </nav>
-
     </header>
 
-    <main>
+    <nav class="navegacao" aria-label="Navegação principal">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <label for="menu-toggle" class="menu-icone" aria-label="Abrir ou fechar menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <ul class="menu">
+            <li><a class="ativo" href="#colecao">Nossa Coleção</a></li>
+
+            <li class="item-dropdown">
+                <a href="#produtos">Produtos</a>
+
+                <ul class="submenu">
+                    <li><a href="#produtos">Mais vendidos</a></li>
+                    <li><a href="#analise">Análise de produtos</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#cadastro">Cadastro</a></li>
+        </ul>
+    </nav>
+
+    <main id="inicio">
 
         <section class="card" id="colecao">
             <h2>Nossa Coleção</h2>
 
-            <img class="imagem-colecao" src="Modelo1.png" alt="Nossa Modelo com as Roupas Alelli">
+            <img class="imagem-colecao"
+                src="Modelo1.png"
+                alt="Modelo usando um conjunto preto da coleção Alelli">
 
             <p>Descubra as peças que são tendência nesta temporada e renove seu guarda-roupa.</p>
 
             <h3>Nossas Categorias</h3>
 
-            <div class="grade-categorias">
-
-                <article class="categoria-item">
+            <ul class="grade-categorias">
+                <li class="categoria-item">
                     <h3>Vestidos e Saias</h3>
                     <p>Peças modernas para diferentes ocasiões.</p>
-                </article>
+                </li>
 
-                <article class="categoria-item">
+                <li class="categoria-item">
                     <h3>Blusas e Camisas</h3>
                     <p>Modelos confortáveis e elegantes.</p>
-                </article>
+                </li>
 
-                <article class="categoria-item">
+                <li class="categoria-item">
                     <h3>Calças e Alfaiataria</h3>
                     <p>Estilo e conforto para o dia a dia.</p>
-                </article>
-
-            </div>
+                </li>
+            </ul>
 
             <h3 id="produtos">Mais Vendidos do Mês</h3>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>Produto</th>
-                        <th>Preço (R$)</th>
-                    </tr>
-                </thead>
-                <tbody>
-    <tr>
-        <td>Vestido Midi Estampado</td>
-        <td>R$ 159,90</td>
-    </tr>
-    <tr>
-        <td>Calça Pantalona de Linho</td>
-        <td>R$ 189,90</td>
-    </tr>
-    <tr>
-        <td>Blusa Básica</td>
-        <td>R$ 89,90</td>
-    </tr>
-    <tr>
-        <td>Saia Longa</td>
-        <td>R$ 129,90</td>
-    </tr>
-    <tr>
-        <td>Camisa Social</td>
-        <td>R$ 149,90</td>
-    </tr>
-</tbody>
-            </table>
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Produto</th>
+                            <th scope="col">Preço (R$)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Vestido Midi Estampado</td>
+                            <td>159,90</td>
+                        </tr>
+
+                        <tr>
+                            <td>Calça Pantalona de Linho</td>
+                            <td>189,90</td>
+                        </tr>
+
+                        <tr>
+                            <td>Blusa Básica</td>
+                            <td>89,90</td>
+                        </tr>
+
+                        <tr>
+                            <td>Saia Longa</td>
+                            <td>129,90</td>
+                        </tr>
+
+                        <tr>
+                            <td>Camisa Social</td>
+                            <td>149,90</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
             <p>
                 Para buscar mais inspirações de looks, confira as tendências no nosso
-                <a href="https://www.instagram.com/alellioficial/" target="_blank" rel="noopener noreferrer">Instagram</a>.
+                <a href="https://www.instagram.com/alellioficial/"
+                    target="_blank"
+                    rel="noopener noreferrer">Instagram</a>.
             </p>
 
             <h3>Desfile: Nova Coleção Outono-Inverno</h3>
 
-            <video controls width="300" poster="assets/images/Modelo1.jpg" preload="none">
-                <source src="Apresentação.MP4" type="video/mp4">
+            <video class="video"
+                controls
+                preload="none"
+                poster="assets/images/modelo1.png"
+                aria-label="Vídeo de apresentação da coleção Alelli">
+
+                <source src="Apresentacao.mp4" type="video/mp4">
+
+                Seu navegador não consegue reproduzir este vídeo.
+                Atualize o navegador ou utilize outro formato compatível.
             </video>
+
+            <!-- preload="none" evita baixar o vídeo antes de a pessoa decidir reproduzi-lo. -->
+
+        </section>
+
+        <section class="card" id="analise">
+            <h2>Análise dos Produtos</h2>
+
+            <p>Pesquise os produtos, confira o estoque e adicione novos itens à lista.</p>
+
+            <div class="controles">
+                <div>
+                    <label for="busca">Buscar produto:</label>
+                    <input type="search" id="busca" placeholder="Digite o nome do produto">
+                </div>
+
+                <button type="button" id="botaoFiltro" aria-pressed="false">
+                    Mostrar estoque baixo
+                </button>
+            </div>
+
+            <ul id="lista" aria-live="polite"></ul>
+
+            <p id="resumo" aria-live="polite"></p>
+
+            <h3>Adicionar produto</h3>
+
+            <form id="formProduto" class="form-produto">
+
+                <label for="nomeProduto">Nome do produto:</label>
+                <input type="text" id="nomeProduto" minlength="2" maxlength="50" required>
+
+                <label for="precoProduto">Preço (R$):</label>
+                <input type="number" id="precoProduto" min="0.01" max="10000" step="0.01" required>
+
+                <label for="estoqueProduto">Quantidade em estoque:</label>
+                <input type="number" id="estoqueProduto" min="0" max="10000" step="1" required>
+
+                <label for="categoriaProduto">Categoria:</label>
+
+                <select id="categoriaProduto" required>
+                    <option value="vestido">Vestidos e Saias</option>
+                    <option value="blusa">Blusas e Camisas</option>
+                    <option value="calca">Calças e Alfaiataria</option>
+                </select>
+
+                <button class="botao" type="submit">Adicionar produto</button>
+
+            </form>
+
+            <h3>Comparação de preços dos produtos iniciais</h3>
+
+            <svg class="grafico"
+                viewBox="0 0 600 270"
+                role="img"
+                aria-labelledby="titulo-grafico descricao-grafico">
+
+                <title id="titulo-grafico">Gráfico de preços dos produtos Alelli</title>
+
+                <desc id="descricao-grafico">
+                    Barras comparando os preços de cinco produtos da loja, em reais.
+                </desc>
+
+                <line x1="145" y1="15" x2="145" y2="235" class="eixo"/>
+                <line x1="145" y1="235" x2="570" y2="235" class="eixo"/>
+
+                <text x="10" y="42">Vestido Midi</text>
+                <rect x="145" y="23" width="271" height="28" rx="4"/>
+
+                <text x="10" y="84">Calça Pantalona</text>
+                <rect x="145" y="65" width="323" height="28" rx="4"/>
+
+                <text x="10" y="126">Blusa Básica</text>
+                <rect x="145" y="107" width="153" height="28" rx="4"/>
+
+                <text x="10" y="168">Saia Longa</text>
+                <rect x="145" y="149" width="220" height="28" rx="4"/>
+
+                <text x="10" y="210">Camisa Social</text>
+                <rect x="145" y="191" width="254" height="28" rx="4"/>
+
+                <text x="145" y="258">R$ 0</text>
+                <text x="330" y="258">R$ 100</text>
+                <text x="515" y="258">R$ 200</text>
+
+            </svg>
+
+            <p class="legenda-grafico">
+                Gráfico ilustrativo com os preços cadastrados na tabela de produtos.
+            </p>
+
         </section>
 
         <section class="card" id="cadastro">
             <h2>Cadastro Clube Alelli</h2>
 
-            <form action="#" method="POST">
+            <form action="#" method="get">
+
                 <fieldset>
-                    <legend>Dados da Cliente (Receba Ofertas Exclusivas)</legend>
+                    <legend>Dados da Cliente (receba ofertas exclusivas)</legend>
 
-                    <p>
-                        <label for="nome">Nome Completo:</label><br>
-                        <input type="text" id="nome" name="nome" required>
-                    </p>
+                    <div class="campo">
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" minlength="3" maxlength="80" required>
+                    </div>
 
-                    <p>
-                        <label for="email">E-mail para contato:</label><br>
+                    <div class="campo">
+                        <label for="email">E-mail para contato:</label>
                         <input type="email" id="email" name="email" required placeholder="voce@exemplo.com">
-                    </p>
+                    </div>
 
-                    <p>
-                        <label for="Tamanho">Tamanho da roupa (34 a 52):</label><br>
-                        <input type="number" id="Tamanho" name="Tamanho" min="34" max="52">
-                    </p>
+                    <div class="campo">
+                        <label for="tamanho">Tamanho da roupa (34 a 52):</label>
+                        <input type="number" id="tamanho" name="tamanho" min="34" max="52" required>
+                    </div>
 
-                    <p>
-                        <label for="aniversario">Data de Aniversário (ganhe cupom de desconto):</label><br>
-                        <input type="date" id="aniversario" name="aniversario">
-                    </p>
+                    <div class="campo">
+                        <label for="aniversario">Data de aniversário:</label>
+                        <input type="date" id="aniversario" name="aniversario" required>
+                    </div>
+
                 </fieldset>
 
-                <p>
-                    <button class="botao" type="submit">Quero ser do Clube Alelli</button>
-                </p>
+                <button class="botao" type="submit">
+                    Quero ser do Clube Alelli
+                </button>
+
             </form>
         </section>
 
     </main>
+
     <footer>
         <p>&copy; 2026 Loja Alelli - Todos os direitos reservados.</p>
     </footer>
-    
-    
-<section id="resultado">
-    <h2>Análise dos Produtos</h2>
 
-    <label for="busca">Buscar produto:</label>
-    <input type="search" id="busca" placeholder="Digite o nome do produto">
-
-    <button type="button" id="botaoFiltro" aria-pressed="false">
-        Mostrar estoque baixo
-    </button>
-
-    <ul id="lista"></ul>
-
-    <p id="resumo" aria-live="polite"></p>
-
-    <h3>Adicionar produto</h3>
-
-    <form id="formProduto">
-        <label for="nomeProduto">Nome:</label>
-        <input type="text" id="nomeProduto" required>
-
-        <label for="precoProduto">Preço:</label>
-        <input type="number" id="precoProduto" min="0.01" step="0.01" required>
-
-        <label for="estoqueProduto">Estoque:</label>
-        <input type="number" id="estoqueProduto" min="0" step="1" required>
-
-        <label for="categoriaProduto">Categoria:</label>
-        <select id="categoriaProduto" required>
-            <option value="vestido">Vestidos e Saias</option>
-            <option value="blusa">Blusas e Camisas</option>
-            <option value="calca">Calças e Alfaiataria</option>
-        </select>
-
-        <button type="submit">Adicionar produto</button>
-    </form>
-</section>
-
-    <script src="js/script.js" defer></script>
 </body>
 </html>
