@@ -57,8 +57,9 @@ projeto-integrador/
 │
 │
 │
-├── Modelo1.png
-├── Apresentação.MP4
+├── imagens/
+│  └── Modelo1.png
+│  └── Apresentação.MP4
 │
 │
 └── telas/
