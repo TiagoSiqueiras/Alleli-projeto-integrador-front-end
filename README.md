@@ -140,7 +140,6 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 ![Cadastro Clube Alelli](telas/Celular8.jpg)
 
 
-## Tabela de Requisitos
 
 # Checklist de Requisitos – Alelli Moda Feminina
 
