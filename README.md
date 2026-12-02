@@ -98,16 +98,16 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 ![Categorias](telas/Categorias.png)
 
 ### Apresentação
-![Categorias](telas/DesfileAlelli.png)
-
-### Cadastro
-![Cadastro](telas/CadastroClubeAlelli.png)
+![Categorias](telas/Apresentação.png)
 
 ### Analise
-![Analise](telas/AnalisedosProdutos.png)
-
-### Produtos
-![Produtos](telas/Produtos.png)
+![Cadastro](telas/AnaliseDosProdutos.png)
 
 ### Adicionar Produtos
-![Adicionar Produtos](telas/AdicionarProdutos.png)
+![Analise](telas/AdicionarProduto.png)
+
+### Tabela
+![Produtos](telas/TabelaDeComparação.png)
+
+### Cadastro Clube Alelli
+![Adicionar Produtos](telas/CadastroClubeAlelli.png)
