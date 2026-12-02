@@ -148,7 +148,7 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 
 | Requisito | Linha de código / referência |
 |---|---|
-| Repositório no GitHub | Não possui linha de código. |
+| Repositório no GitHub | `Repositorio TiagoSiqueira-projeto-integrador-frontend no Git Hub` |
 | Nome do repositório | `TiagoSiqueira-projeto-integrador-frontend` |
 | Organização dos arquivos | `css/`, `js/` e `assets/` |
 | Caminhos relativos | `href="./css/style.css"` |
