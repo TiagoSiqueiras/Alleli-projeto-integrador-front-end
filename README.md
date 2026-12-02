@@ -140,102 +140,144 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 
 ## Tabela de Requisitos
 
-## Checklist de Requisitos do Projeto
+# Checklist de Requisitos – Alelli Moda Feminina
 
-### 2.1 – Repositório e Organização
+## 2.1 – Repositório e organização
 
-| Requisito | Descrição |
+| Requisito | Linha de código / referência |
 |---|---|
-| Repositório no GitHub | Projeto organizado em um repositório público. |
-| Nome do repositório | `projeto-integrador-frontend-[seunome]`. |
-| Organização dos arquivos | Separação em pastas para HTML, CSS, JavaScript, imagens e vídeos. |
-| Caminhos relativos | Utilização de caminhos relativos para conectar os arquivos. |
-| Nomes dos arquivos | Utilização de nomes em letras minúsculas. |
-| Commits convencionais | Utilização de mensagens organizadas nos commits. |
-| Branches e Pull Requests | Desenvolvimento utilizando branches e Pull Requests. |
-| Branch principal | Versão final do projeto na branch `main`. |
+| Repositório no GitHub | Não possui linha de código. |
+| Nome do repositório | `TiagoSiqueira-projeto-integrador-frontend` |
+| Organização dos arquivos | `css/`, `js/` e `assets/` |
+| Caminhos relativos | `href="./css/style.css"` |
+| Nomes dos arquivos | `style.css`, `script.js`, `index.html` |
+| Commits convencionais | `git commit -m "feat: adiciona análise de produtos"` |
+| Branches e Pull Requests | `Aba Commits e aba Pull Requests do Git Hub` |
+| Branch principal | `git push origin main` |
 
-### 2.2 – HTML
+## 2.2 – HTML
 
-| Requisito | Implementação no projeto |
+Arquivo: `index.html`
+
+| Requisito | Linha de código |
 |---|---|
-| Estrutura HTML5 | Utilização de `DOCTYPE`, `html`, `head` e `body`. |
-| Idioma da página | `lang="pt-BR"`. |
-| Meta charset | Configuração UTF-8. |
-| Meta viewport | Configuração para adaptação a diferentes telas. |
-| Título da página | Alelli – Moda Feminina. |
-| Título principal | Utilização da tag `h1`. |
-| Parágrafo descritivo | Apresentação da loja e de sua proposta. |
-| Lista com 3 ou mais itens | Lista de categorias de produtos. |
-| Tabela com linhas e colunas | Tabela de produtos e preços. |
-| Link externo | Link para o Instagram da loja. |
-| Imagem com texto alternativo | Imagem da coleção com atributo `alt`. |
-| Elementos semânticos | Utilização de `header`, `nav`, `main`, `section` e `footer`. |
-| Seções com títulos | Seções de coleção, análise de produtos e cadastro. |
-| Formulário com 4 ou mais campos | Formulário Clube Alelli. |
-| Labels associados aos campos | Utilização de `label` e `for`. |
-| Fieldset e legend | Organização dos campos do formulário. |
-| Campos obrigatórios | Utilização do atributo `required`. |
-| Validação de campos | Utilização de `min`, `max` e `maxlength`. |
-| Vídeo com dois formatos | Utilização de arquivos MP4 e WebM. |
-| Poster do vídeo | Imagem de capa para o vídeo. |
-| Preload | Utilização de `preload="none"` com comentário explicativo. |
-| SVG ou Canvas | Gráfico de comparação dos preços dos produtos. |
-| Acessibilidade do gráfico | Utilização de título e descrição no SVG. |
+| Estrutura HTML5 | `<!DOCTYPE html>` |
+| Idioma da página | `<html lang="pt-BR">` |
+| Meta charset | `<meta charset="UTF-8">` |
+| Meta viewport | `<meta name="viewport" content="width=device-width, initial-scale=1.0">` |
+| Título da página | `<title>Alelli - Moda Feminina</title>` |
+| Título principal H1 | `<h1>Alelli</h1>` |
+| Parágrafo descritivo | `<p>Roupas modernas e atemporais...</p>` |
+| Lista com 3 ou mais itens | `<ul class="grade-categorias">` |
+| Tabela com linhas e colunas | `<table>`, `<tr>`, `<th>` e `<td>` |
+| Link externo | `<a href="https://www.instagram.com/alellioficial/" target="_blank" rel="noopener noreferrer">` |
+| Imagem com texto alternativo | `<img class="imagem-colecao" src="assets/images/modelo1.png" alt="Modelo usando um conjunto preto da coleção Alelli">` |
+| Header | `<header id="cabecalho">` |
+| Nav | `<nav class="navegacao" aria-label="Navegação principal">` |
+| Main | `<main id="inicio">` |
+| Footer | `<footer>` |
+| Duas ou mais seções com títulos | `<section class="card" id="colecao">` |
+| Formulário com 4 ou mais campos | `<form action="#" method="get">` |
+| Labels associados | `<label for="nome">Nome completo:</label>` |
+| Fieldset | `<fieldset>` |
+| Legend | `<legend>Dados da Cliente (receba ofertas exclusivas)</legend>` |
+| Campos obrigatórios | `required` |
+| Validação min e max | `min="34" max="52"` |
+| Vídeo com dois formatos | `<source src="assets/videos/apresentacao.mp4" type="video/mp4">` e `<source src="assets/videos/apresentacao.webm" type="video/webm">` |
+| Poster do vídeo | `poster="assets/images/modelo1.png"` |
+| Preload | `preload="none"` |
+| Comentário sobre preload | `<!-- preload="none" evita baixar o vídeo antes de a pessoa decidir reproduzi-lo. -->` |
+| SVG ou Canvas | `<svg class="grafico" viewBox="0 0 600 270">` |
+| Acessibilidade do gráfico | `<title id="titulo-grafico">` e `<desc id="descricao-grafico">` |
 
-### 2.3 – CSS
+## 2.3 – CSS
 
-| Requisito | Implementação no projeto |
+Arquivos: `css/reset.css` e `css/style.css`
+
+| Requisito | Linha de código |
 |---|---|
-| Arquivo reset.css | Arquivo conectado ao HTML. |
-| Arquivo style.css | Arquivo conectado ao HTML. |
-| Box-sizing | Utilização de `box-sizing: border-box`. |
-| Variáveis CSS | Variáveis definidas em `:root`. |
-| Classes CSS | Utilização de classes para estilização dos elementos. |
-| Seletores por ID | Utilização de seletores como `#cabecalho` e `#analise`. |
-| Seletores combinadores | Utilização de `#cabecalho > p`. |
-| Box Model | Aplicação de margin, padding, border e width. |
-| Pseudo-classes de links | Utilização de `:link`, `:visited`, `:hover` e `:active`. |
-| Estilização de tabelas | Formatação de linhas, colunas e cabeçalhos. |
-| Estilização de listas | Formatação das categorias, navegação e produtos. |
-| Unidade rem | Utilização de `rem` nos tamanhos de fonte. |
-| Comentário sobre rem | Explicação da unidade no arquivo CSS. |
-| Flexbox | Organização dos elementos da navegação. |
-| Item ativo | Utilização da classe `.ativo`. |
-| Menu dropdown | Submenu de navegação com interação por hover e foco. |
-| Menu sticky | Navegação com `position: sticky`. |
-| Menu hambúrguer | Estrutura responsiva com checkbox e ícone. |
-| CSS Grid | Organização das categorias de produtos. |
-| Pseudo-classe estrutural | Utilização de `:nth-child()`. |
-| Efeito de transformação | Utilização de `transform` ao passar o mouse. |
-| Responsividade | Media queries para diferentes tamanhos de tela. |
+| Reset CSS conectado | `<link rel="stylesheet" href="./css/reset.css">` |
+| Style CSS conectado | `<link rel="stylesheet" href="./css/style.css">` |
+| Box-sizing global | `* { box-sizing: border-box; }` |
+| Variáveis CSS | `:root { --cor-principal: #8b7465; }` |
+| Classes CSS | `.card { ... }` |
+| Seletores por ID | `#cabecalho { ... }` |
+| Seletor combinador | `#cabecalho > p { ... }` |
+| Box Model | `padding: var(--espacamento); margin-bottom: 1.5rem; border: 1px solid var(--cor-secundaria);` |
+| Link não visitado | `a:link { color: var(--cor-principal); }` |
+| Link visitado | `a:visited { color: #766052; }` |
+| Link ao passar o mouse | `a:hover { color: #3700ff; }` |
+| Link ao clicar | `a:active { color: #594538; }` |
+| Estilização da tabela | `th, td { border: 1px solid var(--cor-secundaria); padding: 0.7rem; }` |
+| Estilização das listas | `.grade-categorias { list-style: none; }` |
+| Unidade rem | `font-size: 1rem;` |
+| Comentário sobre rem | `/* REM: 1rem acompanha o tamanho-base da fonte do navegador... */` |
+| Flexbox | `.menu { display: flex; justify-content: center; align-items: center; }` |
+| Item ativo | `.menu a.ativo { ... }` |
+| Dropdown | `.item-dropdown:hover .submenu { display: block; }` |
+| Menu sticky | `.navegacao { position: sticky; top: 0; }` |
+| Menu hambúrguer | `.menu-icone { display: none; cursor: pointer; }` |
+| CSS Grid | `.grade-categorias { display: grid; grid-template-columns: repeat(3, 1fr); }` |
+| Pseudo-classe estrutural | `.categoria-item:nth-child(2) { ... }` |
+| Transformação | `.categoria-item:hover { transform: translateY(-0.25rem); }` |
+| Responsividade | `@media (max-width: 700px) { ... }` |
+| Responsividade adicional | `@media (max-width: 480px) { ... }` |
 
-### 2.4 – JavaScript
+## 2.4 – JavaScript
 
-| Requisito | Implementação no projeto |
+Arquivo: `js/script.js`
+
+| Requisito | Linha de código |
 |---|---|
-| Array de objetos | Lista com cinco produtos iniciais. |
-| Propriedades dos objetos | Nome, preço, estoque, categoria e favorito. |
-| Estrutura condicional | Utilização de `if`, `else if` e `else`. |
-| Estrutura switch | Formatação das categorias com `switch`. |
-| Laço for | Utilização de `for...of` para percorrer produtos. |
-| Acumulador | Soma das quantidades em estoque. |
-| Laço while | Percurso dos produtos para encontrar o maior preço. |
-| Funções | Funções de cálculo, classificação e atualização. |
-| Função de processamento | Cálculo do resumo dos produtos. |
-| Função de classificação | Classificação dos preços e estoques. |
-| Declaração de variáveis | Utilização de `const` e `let`. |
-| Conversão de valores | Utilização de `Number()`. |
-| Retorno de funções | Utilização de `return`. |
-| Métodos de arrays | Utilização de `map()`, `filter()` e `reduce()`. |
-| Manipulação do DOM | Criação e atualização de elementos HTML. |
-| createElement | Criação dinâmica dos itens de produtos. |
-| textContent | Inserção de textos nos elementos. |
-| Classes CSS pelo JavaScript | Utilização de `classList.add()`. |
-| Eventos de clique | Favoritar produtos e filtrar estoque. |
-| Evento de busca | Atualização da lista durante a pesquisa. |
-| Evento de formulário | Cadastro de novos produtos. |
-| Delegação de eventos | Controle dos botões de favoritos na lista. |
-| Atualização dinâmica | Exibição do resumo dos produtos na página. |
-| Segurança na inserção de texto | Utilização de `textContent` em vez de `innerHTML` para os dados dos usuários. |
-| Conexão com HTML | Arquivo JavaScript conectado com `defer`. |
+| Array de objetos | `const produtos = [` |
+| Cinco objetos ou mais | `{ id: 1, nome: "Vestido Midi", preco: 159.90, estoque: 10, categoria: "vestido", favorito: false }` |
+| Três propriedades ou mais | `nome`, `preco`, `estoque`, `categoria`, `favorito` |
+| Estrutura if | `if (preco < limite * 0.8)` |
+| Estrutura else if | `else if (preco <= limite)` |
+| Estrutura else | `else { return { texto: "Acima do limite", classe: "acima" }; }` |
+| Estrutura switch | `switch (categoria) {` |
+| Estrutura for | `for (const produto of itens) {` |
+| Acumulador | `quantidadeEstoque += produto.estoque;` |
+| Estrutura while | `while (indice < filtrados.length) {` |
+| Função de cálculo | `function calcularValorEstoque(produto) {` |
+| Função de classificação | `function classificarPreco(preco) {` |
+| Função de formatação | `function formatarCategoria(categoria) {` |
+| Uso de const | `const produtos = [` |
+| Uso de let | `let proximoId = 6;` |
+| Conversão Number | `const preco = Number(document.querySelector("#precoProduto").value);` |
+| Retorno de função | `return produto.preco * produto.estoque;` |
+| Uso de arrays | `const produtos = [...]` |
+| Método map | `.map(produto => produto)` |
+| Método filter | `.filter(produto => produto.nome.toLowerCase().includes(texto) ...)` |
+| Método reduce | `return itens.reduce((total, produto) => {` |
+| Manipulação do DOM | `document.createElement("li")` |
+| textContent | `nome.textContent = produto.nome;` |
+| classList | `item.classList.add("produto-analise", preco.classe, estoque.classe);` |
+| Evento de clique | `lista.addEventListener("click", ouvirLista);` |
+| Evento de busca | `busca.addEventListener("input", desenhar);` |
+| Evento do filtro | `botaoFiltro.addEventListener("click", alternarFiltro);` |
+| Evento de formulário | `formulario.addEventListener("submit", adicionarProduto);` |
+| Delegação de eventos | `evento.target.closest("button[data-acao]")` |
+| Atualização dinâmica | `lista.replaceChildren(...filtrados.map(criarItem));` |
+| Atualização do resumo | `resumo.textContent = ...` |
+| Segurança | `nome.textContent = produto.nome;` |
+| Conexão com HTML | `<script src="./js/script.js" defer></script>` |
+
+## 3 – README
+
+Arquivo: `README.md`
+
+| Requisito | Linha de código |
+|---|---|
+| Título do projeto | `# Alelli – Moda Feminina` |
+| Descrição | `## Sobre o projeto` |
+| Tecnologias utilizadas | `## Tecnologias utilizadas` |
+| Funcionalidades | `## Funcionalidades` |
+| Organização dos arquivos | `## Organização dos arquivos` |
+| Como executar | `## Como executar o projeto` |
+| Capturas de tela desktop | `![Versão Desktop](assets/images/print-desktop.png)` |
+| Capturas de tela mobile | `![Versão Mobile](assets/images/print-mobile.png)` |
+
+---
+
+**Projeto Integrador – Desenvolvimento Front-end para Web**
