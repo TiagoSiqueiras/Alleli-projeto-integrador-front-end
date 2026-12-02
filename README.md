@@ -95,7 +95,7 @@ AVALIAÇÃO PO PARES - avaliado por Isaac Cardoso:
 O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em uma loja de roupas femininas. Gostei da organização do conteúdo da página, que apresenta produtos, categorias, tabela de preços e recursos multimídia. Também achei positivo o uso de elementos semânticos do HTML5, como header, main, section e footer, além dos formulários com diferentes campos, labels e validações, demonstrando a aplicação dos conceitos trabalhados em aula. Outro ponto interessante é a documentação no README, que ajuda a compreender a proposta e a estrutura do projeto. No geral, é um trabalho bem desenvolvido, com uma boa organização e uma proposta criativa, que demonstra dedicação e aplicação prática dos conhecimentos adquiridos na disciplina. Parabéns pelo projeto !
 
 
-## Capturas de tela do projeto
+## Capturas de tela do projeto: Computador
 
 ### Página inicial
 ![Página inicial](telas/Inicio.png)
@@ -117,3 +117,5 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 
 ### Cadastro Clube Alelli
 ![Adicionar Produtos](telas/CadastroClubeAlelli.png)
+
+## Celular
