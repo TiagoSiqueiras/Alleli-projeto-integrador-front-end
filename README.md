@@ -119,3 +119,5 @@ O projeto Alelli apresenta uma proposta interessante e bem definida, com foco em
 ![Adicionar Produtos](telas/CadastroClubeAlelli.png)
 
 ## Celular
+
+(telas/Celular1.png)
