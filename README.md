@@ -2,6 +2,11 @@
 
 Projeto Integrador desenvolvido para a disciplina de Desenvolvimento Front-end para Web.
 
+## Autor
+Nome - Tiago Muniz Siqueira
+Curso - Análise e desenvolvimento de sistemas
+RGM - 48435937
+
 ## Sobre o projeto
 
 A Alelli é uma loja de moda feminina criada com o objetivo de apresentar produtos, categorias e informações de uma loja virtual.
